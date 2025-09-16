@@ -1,0 +1,141 @@
+body {
+  background-color: hsl(210, 22%, 15%); /* Dark mode background */
+  font-family: 'Inter', Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: hsl(210, 36%, 96%); /* Light text for dark background */
+  line-height: 1.6;
+}
+
+.to-do-list {
+  text-align: center;
+  margin-top: 60px;
+}
+
+h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  color: hsl(260, 64%, 70%); /* Softer purple for dark mode */
+  margin-bottom: 30px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+button {
+  font-size: 1.4rem;
+  font-weight: 600;
+  padding: 10px 20px;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 3px 5px rgba(0, 0, 0, 0.3); /* Slightly darker shadow for dark mode */
+}
+
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.5);
+}
+
+.add-button {
+  margin-left: 5px;
+  background-color: hsl(260, 64%, 54%); /* Vibrant purple */
+}
+
+.add-button:hover {
+  background-color: hsl(260, 64%, 44%);
+}
+
+.delete-button {
+  background-color: hsl(0, 70%, 60%); /* Bright red for delete */
+}
+
+.delete-button:hover {
+  background-color: hsl(0, 70%, 50%);
+}
+
+.move-button {
+  background-color: hsl(40, 72%, 60%); /* Bright yellow for move */
+}
+
+.move-button:hover {
+  background-color: hsl(40, 72%, 50%);
+}
+
+input[type="text"] {
+  font-size: 1.4rem;
+  padding: 10px 15px;
+  border: 1px solid hsla(0, 0%, 80%, 0.3); /* Softer border for dark mode */
+  border-radius: 6px;
+  color: hsl(210, 36%, 96%);
+  background-color: hsl(210, 22%, 20%); /* Slightly lighter background for input */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto 20px;
+}
+
+input[type="text"]:focus {
+  border-color: hsl(260, 64%, 54%);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+  outline: none;
+}
+
+ol {
+  padding: 0;
+  list-style: none;
+  margin: 0 auto;
+  max-width: 600px;
+}
+
+li {
+  font-size: 1.6rem;
+  font-weight: 500;
+  padding: 15px 20px;
+  background-color: hsl(210, 22%, 20%); /* Slightly lighter than body background */
+  margin: 10px 0;
+  border: 1px solid hsla(0, 0%, 80%, 0.3);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+li:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+.text {
+  flex: 1;
+  color: hsl(210, 36%, 96%);
+  margin-right: 10px;
+  word-wrap: break-word;
+}
+
+.delete-button, .move-button {
+  padding: 8px 12px;
+  font-size: 1.2rem;
+  margin-left: 8px;
+  border-radius: 6px;
+}
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2.5rem;
+  }
+
+  li {
+    font-size: 1.4rem;
+    padding: 12px 15px;
+  }
+
+  button {
+    font-size: 1.2rem;
+    padding: 8px 16px;
+  }
+}
